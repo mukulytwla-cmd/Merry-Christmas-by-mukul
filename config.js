@@ -68,7 +68,7 @@
     loopWish: true,    // Keep celebrating smoothly in finale
 
     // --- Branding ---
-    brandName: "SaklinCodes Gifts",
+    brandName: "Mukul codes",
     brandTagline: "Handcrafted Digital Wishes",
   };
 
