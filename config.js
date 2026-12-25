@@ -20,7 +20,7 @@
   var DEFAULT_CONFIG = {
     // --- Personalization ---
     recipientName: "My Dear Friend",
-    senderName: "SaklinCodes Gifts",
+    senderName: "mukul codes",
     headline: "Merry Christmas",
     message:
       "May this magical winter night wrap your heart in warmth, fill your home with laughter, and bless your coming year with endless joy and peace.",
